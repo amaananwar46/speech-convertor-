@@ -1,0 +1,48 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+.hero {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(45deg, rgb(32, 32, 79), rgb(209, 104, 104));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.hero h1 {
+  color: rgb(50, 25, 54);
+  margin-bottom: 10px;
+}
+textarea {
+  width: 600px;
+  height: 250px;
+  background-color: rgb(137, 122, 122);
+  color: #fff;
+  font-size: 15px;
+  border: 0;
+  outline: 0;
+  padding: 20px;
+  border-radius: 10px;
+  resize: none;
+  margin-bottom: 30px;
+  cursor: pointer;
+}
+textarea::placeholder {
+  font-size: 16px;
+  color: #fff;
+}
+.row button {
+  font-size: larger;
+  width: 100px;
+  color: #fff;
+  padding: 6px;
+  border-radius: 30px;
+
+  background-color: red;
+}
+.row select {
+  width: 200px;
+}
